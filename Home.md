@@ -1,1 +1,1 @@
-# Logical Protocol Analyzer
+![](https://github.com/nejcsilc/lpa/blob/master/public/modules/core/img/brand/lpa-logo-64.png) 
